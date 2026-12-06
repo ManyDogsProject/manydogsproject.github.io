@@ -96,6 +96,11 @@ Our first large-scale study tested over 700 dogs across 20 research sites on thr
 :::
 ::::
 
+<br><br>
 <center>
 <a href=https://opencollective.com/manydogs class="donate-btn">Donate now!</a>
+<br><br>
+[Download PDF of Case for Support](assets/pdfs/case_for_support.pdf)
+<br>
 </center>
+
