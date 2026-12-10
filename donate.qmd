@@ -2,16 +2,105 @@
 title: ""
 ---
 
-# Donate to ManyDogs
+::::{.columns}
+:::{.column width="45%"}
 
-Are you looking to help us achieve our mission of fostering global collaboration and open science practices through multi-site canine science projects? Well, you can now contribute to our endeavor!
+![](assets/images/manydogs_banner.png)
 
-ManyDogs is a part of the [Open Source Collective](https://opencollective.com/opensource), a registered non-profit organization that helps open science/source projects like us maintain their finances. Anyone can contribute funds to our account (please note that 10% will be deducted by Open Source Collective to fund their services), and we will be able to use those funds for our project. All income and payments are publicly posted to keep our finances transparent.
+:::{.head0}
+Our Case for Support
+:::
 
-If you would like to support ManyDogs, please find out more at <https://opencollective.com/manydogs> or [email us](mailto::manydogsproject@gmail.com). 
+<!-- ::: {.callout-note icon=false} -->
+<!-- ## Enhancing the lives of dogs and people through collaborative science -->
+<!-- ::: -->
+
+:::{.text-col}
+:::{.head1}
+**Enhancing the lives of dogs and people through collaborative science**
+:::
+:::
 
 
 
 
-![Photo by <a href="https://unsplash.com/@juliablumberg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Julia Blumberg</a> on <a href="https://unsplash.com/photos/a-group-of-small-dogs-standing-next-to-each-other-3sprpHekiRU?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>](images/julia-blumberg-3sprpHekiRU-unsplash_cropped.jpg)
-      
+## The ManyDogs Vision
+The science of how dogs think, learn, and communicate shapes how they are trained, housed, and cared for. Yet, we have a suprisingly incomplete understanding of dogs and the factors that support healthy dog-human bonds.
+ManyDogs is working to change that.
+
+ManyDogs is an international research consortium that brings together scientists, industry professionals, and community members to address important questions affecting dogs and the people who love them. Researchers from around the world collaborate to conduct coordinated, large-scale studies of dog behavior and cognition across diverse populations, cultures, and environments.
+
+<!-- ## You Can Help ManyDogs -->
+<!-- ### Your support funds: -->
+
+<!-- **Collaboration:** Opportunities for researchers, dog professionals, and the public to collaborate and shape the future of canine science -->
+
+<!-- **Sharing Resources:** Reports, presentations, and freely accessible resources that bring research findings to academic and public audiences -->
+
+<!-- **Future Global Leaders:** Efforts to expand and sustain our global research network by training the next generation of canine scientists -->
+:::
+
+:::{.column width="10%"}
+:::
+
+:::{.column width="45%"}
+
+![](assets/images/cfs_dog.png)
+
+:::{.text-col2}
+:::{.head2}
+Why ManyDogs Matters
+:::
+
+### The science guiding dog welfare should be worthy of the animals it serves
+#### **Global, Diverse Network**
+By working across countries, communities, and dog populations, ManyDogs can test whether findings hold across different contexts rather than assuming that one narrow sample represents all dogs.
+
+#### **Large-Scale, High-Quality Science**
+Multi-site studies allow for standardized methodologies to be used across large samples. Together, we can do what no individual laboratory can do on its own.
+:::
+
+<!-- :::{.head1} -->
+<!-- Our first large-scale study tested over 700 dogs across 20 research sites on three continents — and we're just getting started. -->
+<!-- ::: -->
+:::
+::::
+
+:::{.text-box3}
+:::{.head1}
+Our first large-scale study tested over 700 dogs across 20 research sites on three continents — and we're just getting started.
+:::
+:::
+
+## You Can Help ManyDogs
+### Your support funds:
+
+::::{.columns}
+:::{.column width="33%"}
+![](assets/images/cfs_collaboration.png)
+**Collaboration** Opportunities for researchers, dog professionals, and the public to collaborate and shape the future of canine science
+
+:::
+
+:::{.column width="33%"}
+![](assets/images/cfs_sharing.png)
+**Sharing Resources** Reports, presentations, and freely accessible resources that bring research findings to academic and public audiences
+
+
+:::
+
+:::{.column width="33%"}
+![](assets/images/cfs_global.png)
+**Future Global Leaders** Efforts to expand and sustain our global research network by training the next generation of canine scientists
+
+:::
+::::
+
+<br><br>
+<center>
+<a href=https://opencollective.com/manydogs class="donate-btn">Donate now!</a>
+<br><br>
+[Download PDF of Case for Support](assets/pdfs/case_for_support.pdf)
+<br>
+</center>
+
