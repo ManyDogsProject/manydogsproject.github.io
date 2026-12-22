@@ -35,11 +35,11 @@ image: 'images/many_dogs_banner_wide.jpg'
 
 <p></p>
 
-::: {.callout-note title="Dog Community Survey"}
-What does the dog community want to know? 🐶
+<!-- ::: {.callout-note title="Dog Community Survey"} -->
+<!-- What does the dog community want to know? 🐶 -->
 
-Take our [survey on canine science interests](https://ssp.qualtrics.com/jfe/form/SV_cGhF6eGPOGJYHSS), which will help shape the direction of future ManyDogs studies. Open to all dog enthusiasts over 19!
-:::
+<!-- Take our [survey on canine science interests](https://ssp.qualtrics.com/jfe/form/SV_cGhF6eGPOGJYHSS), which will help shape the direction of future ManyDogs studies. Open to all dog enthusiasts over 19! -->
+<!-- ::: -->
 
 ManyDogs is an international consortium of researchers interested in canine science. Our primary goal is to foster global collaboration and open science practices (i.e., transparency and reproducibility) through multi-site projects. Read our [Mission Statement](mission.qmd) for a detailed explanation of our purpose. 
 
